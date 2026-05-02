@@ -1,0 +1,26 @@
+/* Simple dashboard styles */
+
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.dashboard-container {
+  display: flex;
+  flex: 1;
+}
+
+.main-content {
+  margin-left: 250px;
+  padding: 20px;
+  margin-top: 70px;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .main-content {
+    margin-left: 0;
+    margin-top: 0;
+  }
+}
